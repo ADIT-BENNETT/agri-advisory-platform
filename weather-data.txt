@@ -1,1 +1,11 @@
-Weather Data: Crop advisory dataset
+Weather Data: Agriculture Advisory Platform
+
+Crop Advisory:
+- Suitable crops based on soil and climate.
+- Seasonal crop recommendations.
+
+Farm Weather Advisory:
+- Temperature: 28°C
+- Humidity: 65%
+- Rainfall: Moderate
+- Recommendation: Suitable conditions for crop growth.
