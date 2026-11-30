@@ -1,1 +1,7 @@
-Weather Data: Initial dataset
+Weather Data: Farm Weather dataset
+
+Farm Weather Advisory:
+- Temperature: 28°C
+- Humidity: 65%
+- Rainfall: Moderate
+- Recommendation: Suitable conditions for crop growth.
